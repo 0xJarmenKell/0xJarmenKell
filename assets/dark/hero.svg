@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="276" viewBox="0 0 900 276" fill="none" role="img" aria-label="Youssef Yousry Younis (@0xJarmenKell) — Founder &amp; CTO at Techverse, Senior Full-Stack Engineer at DevHouse LTD.">
+<title>Youssef Yousry Younis (@0xJarmenKell) — Founder &amp; CTO at Techverse, Senior Full-Stack Engineer at DevHouse LTD.</title>
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI Variable Display','Segoe UI','Helvetica Neue',Arial,sans-serif}
+.mono{font-family:ui-monospace,'SF Mono','Cascadia Code','JetBrains Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.num{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI Variable Display','Segoe UI','Helvetica Neue',Arial,sans-serif;font-variant-numeric:tabular-nums}
+</style>
+<defs>
+<clipPath id="hero-clip"><rect width="900" height="276" rx="12"/></clipPath>
+<pattern id="dot-grid" width="18" height="18" patternUnits="userSpaceOnUse">
+  <circle cx="9" cy="9" r="1" fill="#384150" opacity=".34"/>
+</pattern></defs>
+<g clip-path="url(#hero-clip)">
+<rect width="900" height="276" fill="#111419"/>
+<rect x="608" y="0" width="292" height="276" fill="#161b22"/>
+<rect x="608" y="0" width="292" height="276" fill="url(#dot-grid)"/>
+<path d="M608.5 0V276" stroke="#262c36"/>
+<circle cx="42" cy="40" r="3.5" fill="#22c55e"/>
+<text x="53" y="44" class="sans" font-size="12.5" font-weight="500" fill="#9da5b4">Available for consulting and senior engineering</text>
+<text x="38" y="96" class="sans" font-size="38" font-weight="700" letter-spacing="-1.0" fill="#f0f3f6">Youssef Yousry Younis</text>
+<text x="39" y="128" class="sans" font-size="15.5" font-weight="500" fill="#f0f3f6">Founder &amp; CTO at Techverse<tspan fill="#384150" dx="10">/</tspan><tspan fill="#9da5b4" dx="10">Senior Full-Stack Engineer at DevHouse</tspan></text>
+<text x="39" y="168" class="sans" font-size="14" fill="#9da5b4">Architecting enterprise ERPs, bilingual web platforms, and custom e-commerce</text>
+<text x="39" y="190" class="sans" font-size="14" fill="#9da5b4">for teams across Egypt, the UAE, Kuwait, and Australia.</text>
+<path d="M39 220H572" stroke="#21262d"/>
+<text x="39.0" y="245" class="mono" font-size="12" font-weight="500" fill="#4d9fff">@0xJarmenKell</text>
+<path d="M147.5 234v13" stroke="#384150"/>
+<text x="161" y="245" class="sans" font-size="12.5" fill="#7b8494">Cairo, Egypt</text>
+<path d="M246.5 234v13" stroke="#384150"/>
+<text x="260" y="245" class="sans" font-size="12.5" fill="#7b8494">4+ years shipping production web &amp; security systems</text>
+<rect x="636" y="28" width="42" height="32" rx="6" fill="#111419" stroke="#384150"/><text x="657" y="49" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#f0f3f6">0x</text>
+<text x="872" y="48.5" text-anchor="end" class="mono" font-size="11" fill="#7b8494">CAI / UTC+2</text>
+<text x="636" y="92" class="sans" font-size="11.5" font-weight="500" fill="#7b8494">Focus</text>
+<text x="872" y="92" text-anchor="end" class="sans" font-size="12" font-weight="500" fill="#f0f3f6">ERP, CRM &amp; Web Platforms</text>
+<path d="M636 108.5H872" stroke="#21262d"/>
+<text x="636" y="126" class="sans" font-size="11.5" font-weight="500" fill="#7b8494">Frontend</text>
+<text x="872" y="126" text-anchor="end" class="sans" font-size="12" font-weight="500" fill="#f0f3f6">Next.js, Angular, React</text>
+<path d="M636 142.5H872" stroke="#21262d"/>
+<text x="636" y="160" class="sans" font-size="11.5" font-weight="500" fill="#7b8494">Backend</text>
+<text x="872" y="160" text-anchor="end" class="sans" font-size="12" font-weight="500" fill="#f0f3f6">Node.js, PHP, PostgreSQL</text>
+<path d="M636 176.5H872" stroke="#21262d"/>
+<text x="636" y="194" class="sans" font-size="11.5" font-weight="500" fill="#7b8494">Systems</text>
+<text x="872" y="194" text-anchor="end" class="sans" font-size="12" font-weight="500" fill="#f0f3f6">Docker, AWS, Linux, eJPT</text>
+<path d="M636 220H872" stroke="#21262d"/>
+<text x="636" y="245" class="mono" font-size="11.5" font-weight="500" fill="#4d9fff">youssefyousry.techverse.site</text>
+<g transform="translate(860.0 235.0) scale(1.000)" stroke="#4d9fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5 8.5 3.5"/><path d="M4.2 3.5h4.3v4.3"/></g>
+</g>
+<rect x=".5" y=".5" width="899" height="275" rx="11.5" fill="none" stroke="#262c36"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" fill="none" role="img" aria-label="Selected work — browse all repositories">
+<title>Selected work — browse all repositories</title>
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI Variable Display','Segoe UI','Helvetica Neue',Arial,sans-serif}
+.mono{font-family:ui-monospace,'SF Mono','Cascadia Code','JetBrains Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.num{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI Variable Display','Segoe UI','Helvetica Neue',Arial,sans-serif;font-variant-numeric:tabular-nums}
+</style>
+<text x="0" y="24" class="sans" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#f0f3f6">Selected work</text>
+<text x="0" y="46" class="sans" font-size="13.5" fill="#7b8494">Production platforms and web applications shipped across MENA and Australia.</text>
+<text x="882" y="23" text-anchor="end" class="sans" font-size="13" font-weight="500" fill="#4d9fff">All repositories</text>
+<g transform="translate(887.0 12.5) scale(1.042)" stroke="#4d9fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5 8.5 3.5"/><path d="M4.2 3.5h4.3v4.3"/></g>
+</svg>

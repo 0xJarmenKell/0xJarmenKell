@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="158" viewBox="0 0 450 158" fill="none" role="img" aria-label="FlexoraERP System (web.flexora-erp.net) — Live enterprise ERP web application powering RTL Arabic workflows across finance, inventory, and operations.">
+<title>FlexoraERP System (web.flexora-erp.net) — Live enterprise ERP web application powering RTL Arabic workflows across finance, inventory, and operations.</title>
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI Variable Display','Segoe UI','Helvetica Neue',Arial,sans-serif}
+.mono{font-family:ui-monospace,'SF Mono','Cascadia Code','JetBrains Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.num{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI Variable Display','Segoe UI','Helvetica Neue',Arial,sans-serif;font-variant-numeric:tabular-nums}
+</style>
+<rect x="7.5" y="0.5" width="442" height="147" rx="10" fill="#f8f9fb" stroke="#dfe3ea"/>
+<text x="29" y="33" class="sans" font-size="16" font-weight="600" letter-spacing="-0.25" fill="#111318">FlexoraERP System</text>
+<g transform="translate(419.0 21.0) scale(1.042)" stroke="#5f6b7d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5 8.5 3.5"/><path d="M4.2 3.5h4.3v4.3"/></g>
+<text x="29" y="53" class="mono" font-size="11.5" font-weight="500" fill="#005fd9">web.flexora-erp.net</text>
+<text x="29" y="78.5" class="sans" font-size="13" fill="#475161">Live enterprise ERP web application powering RTL Arabic</text>
+<text x="29" y="98.0" class="sans" font-size="13" fill="#475161">workflows across finance, inventory, and operations.</text>
+<rect x="29.0" y="112.0" width="60.0" height="22.0" rx="6" fill="#edf4ff" stroke="#c5dcff"/><text x="59.0" y="126.8" text-anchor="middle" class="sans" font-size="11" font-weight="500" fill="#005fd9">Web App</text>
+<rect x="95.0" y="112.0" width="55.2" height="22.0" rx="6" fill="#ffffff" stroke="#dfe3ea"/><text x="122.6" y="126.8" text-anchor="middle" class="sans" font-size="11" font-weight="500" fill="#475161">Angular</text>
+<rect x="156.2" y="112.0" width="93.1" height="22.0" rx="6" fill="#ffffff" stroke="#dfe3ea"/><text x="202.8" y="126.8" text-anchor="middle" class="sans" font-size="11" font-weight="500" fill="#475161">Enterprise ERP</text>
+</svg>
