@@ -10,7 +10,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/hero.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/light/hero.svg" />
-      <img src="./assets/dark/hero.svg" width="100%" alt="Youssef Yousry Younis (@0xJarmenKell) — Founder &amp; CTO at Techverse, Senior Full-Stack Engineer at DevHouse. Architecting enterprise ERPs, bilingual web platforms, and custom e-commerce across Egypt, the UAE, Kuwait, and Australia." />
+      <img src="./assets/dark/hero.svg" width="100%" alt="Youssef Yousry Younis (@0xJarmenKell) — Founder &amp; CEO at Techverse, Senior Full-Stack Engineer at DevHouse. Architecting enterprise ERPs, bilingual web platforms, and custom e-commerce across Egypt, the UAE, Kuwait, and Australia." />
     </picture>
   </a>
 </p>
@@ -29,7 +29,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/practice.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/light/practice.svg" />
-    <img src="./assets/dark/practice.svg" width="100%" alt="Core areas — Engineering Leadership: Founder and CTO at Techverse. Full-Stack &amp; Enterprise Web: ERPs, bilingual Next.js and Angular apps, REST APIs, and custom WordPress commerce. Infrastructure &amp; Security: Linux administration, CCNA networking, Docker and AWS pipelines, and web application security testing." />
+    <img src="./assets/dark/practice.svg" width="100%" alt="Core areas — Engineering Leadership: Founder and CEO at Techverse. Full-Stack &amp; Enterprise Web: ERPs, bilingual Next.js and Angular apps, REST APIs, and custom WordPress commerce. Infrastructure &amp; Security: Linux administration, CCNA networking, Docker and AWS pipelines, and web application security testing." />
   </picture>
 </p>
 

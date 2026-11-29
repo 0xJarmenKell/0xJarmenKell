@@ -50,7 +50,7 @@ PRACTICE = [
         "Engineering Leadership",
         "layers",
         [
-            "Founder and CTO at Techverse, guiding",
+            "Founder and CEO at Techverse, guiding",
             "system architecture, code quality, and",
             "end-to-end production delivery.",
         ],
@@ -302,7 +302,7 @@ def build_hero(theme: str, t: dict[str, str]) -> None:
 
     b.append(
         f'<text x="39" y="128" class="sans" font-size="15.5" font-weight="500" fill="{t["ink"]}">'
-        f'Founder &amp; CTO at Techverse'
+        f'Founder &amp; CEO at Techverse'
         f'<tspan fill="{t["border_strong"]}" dx="10">/</tspan>'
         f'<tspan fill="{t["ink2"]}" dx="10">Senior Full-Stack Engineer at DevHouse</tspan></text>'
     )
@@ -384,7 +384,7 @@ def build_hero(theme: str, t: dict[str, str]) -> None:
             h,
             "\n".join(b),
             defs=defs,
-            title=f"{NAME} ({HANDLE}) — Founder & CTO at Techverse, Senior Full-Stack Engineer at DevHouse LTD.",
+            title=f"{NAME} ({HANDLE}) — Founder & CEO at Techverse, Senior Full-Stack Engineer at DevHouse LTD.",
         ),
     )
 
