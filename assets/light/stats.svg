@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="396" viewBox="0 0 900 396" fill="none" role="img" aria-label="GitHub activity for 0xJarmenKell: 398 contributions all-time, 126 in the past year, longest streak 4 days, top languages JavaScript, Ruby, TypeScript, Nim">
-<title>GitHub activity for 0xJarmenKell: 398 contributions all-time, 126 in the past year, longest streak 4 days, top languages JavaScript, Ruby, TypeScript, Nim</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="396" viewBox="0 0 900 396" fill="none" role="img" aria-label="GitHub activity for 0xJarmenKell: 399 contributions all-time, 127 in the past year, longest streak 4 days, top languages JavaScript, Ruby, TypeScript, Nim">
+<title>GitHub activity for 0xJarmenKell: 399 contributions all-time, 127 in the past year, longest streak 4 days, top languages JavaScript, Ruby, TypeScript, Nim</title>
 <style>
 .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI Variable Display','Segoe UI','Helvetica Neue',Arial,sans-serif}
 .mono{font-family:ui-monospace,'SF Mono','Cascadia Code','JetBrains Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
@@ -11,10 +11,10 @@
 <text x="872" y="41" text-anchor="end" class="mono" font-size="11" fill="#5f6b7d">Updated 2026-11-29</text>
 <path d="M28 60.5H872" stroke="#e5e8ee"/>
 <path d="M28 130.5H872" stroke="#e5e8ee"/>
-<text x="28.0" y="97" class="num" font-size="24" font-weight="700" letter-spacing="-0.5" fill="#111318">398</text>
+<text x="28.0" y="97" class="num" font-size="24" font-weight="700" letter-spacing="-0.5" fill="#111318">399</text>
 <text x="28.0" y="117" class="sans" font-size="11.5" fill="#5f6b7d">All-time contributions</text>
 <path d="M196.8 74V118" stroke="#e5e8ee"/>
-<text x="214.8" y="97" class="num" font-size="24" font-weight="700" letter-spacing="-0.5" fill="#111318">126</text>
+<text x="214.8" y="97" class="num" font-size="24" font-weight="700" letter-spacing="-0.5" fill="#111318">127</text>
 <text x="214.8" y="117" class="sans" font-size="11.5" fill="#5f6b7d">Past 12 months</text>
 <path d="M365.6 74V118" stroke="#e5e8ee"/>
 <text x="383.6" y="97" class="num" font-size="24" font-weight="700" letter-spacing="-0.5" fill="#111318">65</text>
@@ -27,24 +27,24 @@
 <text x="721.2" y="117" class="sans" font-size="11.5" fill="#5f6b7d">Active since</text>
 <text x="28" y="156" class="sans" font-size="12" font-weight="600" fill="#475161">Top languages</text>
 <g clip-path="url(#lang-bar)"><rect x="28" y="166" width="844" height="8" fill="#ebedf2"/>
-<rect x="28.00" y="166" width="467.94" height="8" fill="#005fd9"/>
-<rect x="495.44" y="166" width="110.20" height="8" fill="#2b7fff"/>
-<rect x="605.13" y="166" width="105.10" height="8" fill="#6aa8ff"/>
-<rect x="709.73" y="166" width="65.39" height="8" fill="#475569"/>
-<rect x="774.62" y="166" width="52.37" height="8" fill="#64748b"/>
-<rect x="826.49" y="166" width="17.31" height="8" fill="#8291a5"/>
-<rect x="843.30" y="166" width="29.20" height="8" fill="#b5c0ce"/>
+<rect x="28.00" y="166" width="471.37" height="8" fill="#005fd9"/>
+<rect x="498.87" y="166" width="111.00" height="8" fill="#2b7fff"/>
+<rect x="609.38" y="166" width="105.87" height="8" fill="#6aa8ff"/>
+<rect x="714.75" y="166" width="65.87" height="8" fill="#475569"/>
+<rect x="780.11" y="166" width="46.54" height="8" fill="#64748b"/>
+<rect x="826.16" y="166" width="17.43" height="8" fill="#8291a5"/>
+<rect x="843.09" y="166" width="29.41" height="8" fill="#b5c0ce"/>
 </g>
 <circle cx="32.0" cy="192" r="3.5" fill="#005fd9"/>
-<text x="41.0" y="196" class="sans" font-size="12" font-weight="500" fill="#111318">JavaScript <tspan class="mono" font-size="11" font-weight="400" fill="#5f6b7d">55.4%</tspan></text>
+<text x="41.0" y="196" class="sans" font-size="12" font-weight="500" fill="#111318">JavaScript <tspan class="mono" font-size="11" font-weight="400" fill="#5f6b7d">55.8%</tspan></text>
 <circle cx="172.7" cy="192" r="3.5" fill="#2b7fff"/>
-<text x="181.7" y="196" class="sans" font-size="12" font-weight="500" fill="#111318">Ruby <tspan class="mono" font-size="11" font-weight="400" fill="#5f6b7d">13.0%</tspan></text>
+<text x="181.7" y="196" class="sans" font-size="12" font-weight="500" fill="#111318">Ruby <tspan class="mono" font-size="11" font-weight="400" fill="#5f6b7d">13.1%</tspan></text>
 <circle cx="313.3" cy="192" r="3.5" fill="#6aa8ff"/>
-<text x="322.3" y="196" class="sans" font-size="12" font-weight="500" fill="#111318">TypeScript <tspan class="mono" font-size="11" font-weight="400" fill="#5f6b7d">12.4%</tspan></text>
+<text x="322.3" y="196" class="sans" font-size="12" font-weight="500" fill="#111318">TypeScript <tspan class="mono" font-size="11" font-weight="400" fill="#5f6b7d">12.5%</tspan></text>
 <circle cx="454.0" cy="192" r="3.5" fill="#475569"/>
 <text x="463.0" y="196" class="sans" font-size="12" font-weight="500" fill="#111318">Nim <tspan class="mono" font-size="11" font-weight="400" fill="#5f6b7d">7.7%</tspan></text>
 <circle cx="594.7" cy="192" r="3.5" fill="#64748b"/>
-<text x="603.7" y="196" class="sans" font-size="12" font-weight="500" fill="#111318">Python <tspan class="mono" font-size="11" font-weight="400" fill="#5f6b7d">6.1%</tspan></text>
+<text x="603.7" y="196" class="sans" font-size="12" font-weight="500" fill="#111318">Python <tspan class="mono" font-size="11" font-weight="400" fill="#5f6b7d">5.5%</tspan></text>
 <circle cx="735.3" cy="192" r="3.5" fill="#8291a5"/>
 <text x="744.3" y="196" class="sans" font-size="12" font-weight="500" fill="#111318">PHP <tspan class="mono" font-size="11" font-weight="400" fill="#5f6b7d">2.0%</tspan></text>
 <path d="M28 214.5H872" stroke="#e5e8ee"/>
@@ -425,8 +425,8 @@
 <rect x="840.2" y="304.0" width="12" height="12" rx="2.5" fill="#c6dffe"><title>1 on 2026-11-26</title></rect>
 <rect x="840.2" y="319.0" width="12" height="12" rx="2.5" fill="#0050bd"><title>4 on 2026-11-27</title></rect>
 <rect x="840.2" y="334.0" width="12" height="12" rx="2.5" fill="#ebedf2"><title>0 on 2026-11-28</title></rect>
-<rect x="856.1" y="244.0" width="12" height="12" rx="2.5" fill="#0050bd"><title>4 on 2026-11-29</title></rect>
-<text x="28" y="374" class="sans" font-size="12" fill="#475161">126 contributions in the last 12 months</text>
+<rect x="856.1" y="244.0" width="12" height="12" rx="2.5" fill="#0050bd"><title>5 on 2026-11-29</title></rect>
+<text x="28" y="374" class="sans" font-size="12" fill="#475161">127 contributions in the last 12 months</text>
 <text x="755" y="374" text-anchor="end" class="sans" font-size="11" fill="#5f6b7d">Less</text>
 <rect x="763" y="364" width="11" height="11" rx="2.5" fill="#ebedf2"/>
 <rect x="778" y="364" width="11" height="11" rx="2.5" fill="#c6dffe"/>
