@@ -36,7 +36,7 @@ LOCATION = "Cairo, Egypt"
 EMAIL = "youssefyousry994@gmail.com"
 PORTFOLIO_URL = "https://youssefyousry.techverse.site/"
 PORTFOLIO_HOST = "youssefyousry.techverse.site"
-RESUME_URL = "https://youssefyousry.techverse.site/wp-content/themes/YousryTheme/cv/youssef-yousry-gcv.pdf"
+RESUME_URL = "https://youssefyousry.techverse.site/wp-content/uploads/2026/11/youssef-yousry-gcv.pdf?v=20261226c"
 
 HERO_SPECS = [
     ("Focus", "ERP, CRM & Web Platforms"),
@@ -334,7 +334,7 @@ def build_hero(theme: str, t: dict[str, str]) -> None:
     b.append(f'<path d="M{div2}.5 234v13" stroke="{t["border_strong"]}"/>')
     b.append(
         f'<text x="{div2 + 14}" y="245" class="sans" font-size="12.5" fill="{t["ink3"]}">'
-        f'4+ years shipping production web &amp; security systems</text>'
+        f'5+ years shipping production web &amp; security systems</text>'
     )
 
     # Right column: geometric 0x monogram + architectural key-value spec ledger
